@@ -7,6 +7,7 @@
 # Question 1
 void Chassis_Board_LEDs_Init()
 {
+
     P8->SEL0 &= ~0xE1;
     P8->SEL1 &= ~0xE1;
     P8->OUT  &= ~0xE1;
@@ -16,6 +17,7 @@ void Chassis_Board_LEDs_Init()
 # Question 2
 void Print_Tenth()
 {
+
     for (int i = 10; i <= 51; i++) {
         if (i % 10 == 0) {
             printf("Index %d: Every 10th iteration.\n", i);
